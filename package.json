@@ -12,9 +12,9 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
-    "@blocknote/core": "^0.58.0",
-    "@blocknote/react": "^0.58.0",
-    "@blocknote/shadcn": "^0.58.0",
+    "@blocknote/core": "^0.59.0",
+    "@blocknote/react": "^0.59.0",
+    "@blocknote/shadcn": "^0.59.0",
     "@supabase/ssr": "^0.12.7",
     "@vercel/analytics": "2.0.1",
     "class-variance-authority": "^0.7.1",
